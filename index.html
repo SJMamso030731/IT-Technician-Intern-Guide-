@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INTERN·IT | Troubleshooting Guide for IT Technician Interns</title>
+<meta name="description" content="A 6-step troubleshooting method, a library of common IT problems with fixes, and a checklist for IT technician interns.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="brand" href="#top"><span class="logo">&gt;_</span><span><b>INTERN·IT</b><small>Troubleshooting guide</small></span></a>
+  <button class="menu" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <nav id="nav">
+    <a href="#method">Method</a><a href="#matrix">Problems</a><a href="#community">Community</a><a href="#checklist">Checklist</a><a href="#project">Project</a><a class="cta" href="#contribute">Upload a fix</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <p class="tag"><i></i>Field protocol · v6.0</p>
+    <h1>Never guess.<br><em>Troubleshoot.</em></h1>
+    <p class="sub">The professional 6-step troubleshooting method, applied to every problem an IT technician intern meets, from a PC that will not power on to a Packet Tracer ping that times out. Follow the steps, find the fix, document the result.</p>
+    <div class="actions"><a class="btn solid" href="#matrix">Open the problem library &rarr;</a><a class="btn" href="#method">Learn the 6 steps</a></div>
+    <p class="rule"><b>Golden rule:</b> if you don't know, say so. Never pretend. Search the exact error message. Ask a senior technician. Document everything.</p>
+    <div class="scope" aria-hidden="true"><span>Diagnostics online</span><strong>ERR_CODE: 0x000, cause unknown until proven</strong></div>
+    <dl class="stats">
+      <div><dt>Step method</dt><dd>6</dd></div>
+      <div><dt>Categories</dt><dd id="statCats">0</dd></div>
+      <div><dt>Problems solved</dt><dd id="statProbs">0</dd></div>
+      <div><dt>Available</dt><dd>24/7</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap" id="method">
+    <p class="kicker">01 · The method</p>
+    <h2>The 6 steps of troubleshooting</h2>
+    <p class="sub">The same six steps are applied to every problem on this site. They separate a technician from someone guessing at a computer.</p>
+    <ol class="steps">
+      <li><span>01</span><small>Gather the facts</small><h3>Identify the Problem</h3><p>Ask what is wrong, when it started, what changed, and read the exact error message.</p></li>
+      <li><span>02</span><small>Guess the likely cause</small><h3>Establish a Theory</h3><p>Start with the most likely and simplest cause first. Cables before motherboards.</p></li>
+      <li><span>03</span><small>Prove it, one change</small><h3>Test the Theory</h3><p>Test one thing at a time. If the theory is wrong, go back to Step 2.</p></li>
+      <li><span>04</span><small>Plan the fix</small><h3>Establish a Plan</h3><p>Plan the fix, back up data if needed, and tell the user what will happen.</p></li>
+      <li><span>05</span><small>Do the fix</small><h3>Implement the Solution</h3><p>Make one change at a time so you always know what fixed it.</p></li>
+      <li class="last"><span>06</span><small>Test and record</small><h3>Verify &amp; Document</h3><p>Restart, test with the user watching, then write down problem, solution and date.</p></li>
+    </ol>
+    <p class="callout">Theory wrong? That is normal. Go back to Step 2 and never skip ahead.<small>One change at a time</small></p>
+  </section>
+
+  <section class="wrap" id="matrix">
+    <p class="kicker">02 · Symptom matrix</p>
+    <h2>Every problem, every fix</h2>
+    <p class="sub" id="matrixSub"></p>
+    <input class="search" id="probSearch" type="search" placeholder="Search: printer, wifi, blue screen..." aria-label="Search problems">
+    <div class="tabs" id="probTabs" role="tablist"></div>
+    <div id="probList"></div>
+  </section>
+
+  <section class="wrap" id="contribute">
+    <p class="kicker">03 · Contribution console</p>
+    <h2>Upload your solved problem</h2>
+    <p class="sub">Solved something that is not in the library? Log it here. The next intern who meets the same fault will find your fix instead of guessing.</p>
+    <div class="panel jobcard"><b>Write it like a job card</b><p>&rarr; What was the problem (Step 1)</p><p>&rarr; How you solved it using Steps 2 to 6</p><p>&rarr; Which tools you used</p></div>
+    <p class="note">Your name is saved with each post. You can delete your own posts at any time.</p>
+    <form class="panel form" id="postForm">
+      <label>Your name<input name="name" required maxlength="40" placeholder="Your name"></label>
+      <label>Category<select name="cat" id="postCat"></select></label>
+      <label>Problem title<input name="title" required maxlength="80" placeholder="Printer shows offline after Windows update"></label>
+      <label>What was the problem (Step 1)<textarea name="problem" required rows="4" placeholder="What the user reported, the exact error message, when it started."></textarea></label>
+      <label>How did you solve it (Steps 2 to 6)<textarea name="fix" required rows="5" placeholder="Your theory, how you tested it, the fix, and how you verified it with the user."></textarea></label>
+      <label>Tools used<input name="tools" maxlength="80" placeholder="CMD, Device Manager, Packet Tracer"></label>
+      <button class="btn solid" type="submit">Publish my solution</button>
+    </form>
+  </section>
+
+  <section class="wrap" id="community">
+    <p class="kicker">03B · Knowledge archive</p>
+    <h2>Community solutions</h2>
+    <p class="sub">Real problems solved by interns, in their own words. Search by keyword or filter by category.</p>
+    <input class="search" id="postSearch" type="search" placeholder="Search community solutions..." aria-label="Search community solutions">
+    <div class="tabs" id="postTabs"></div>
+    <div id="postList"></div>
+  </section>
+
+  <section class="wrap" id="checklist">
+    <p class="kicker">04 · Before you leave the user</p>
+    <h2>The intern checklist</h2>
+    <p class="sub">A fix is not finished when the screen comes back. It is finished when the user agrees it works and the job card is written.</p>
+    <ul class="checks" id="checks"></ul>
+  </section>
+
+  <section class="wrap">
+    <div class="golden">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5L15.5 10"/></svg>
+      <p class="kicker">The golden rule</p>
+      <h2>If you don't know, say so. Never pretend.</h2>
+      <ul>
+        <li>Google the exact error message.</li>
+        <li>Ask a senior technician.</li>
+        <li>Document everything.</li>
+      </ul>
+      <p>Interns panic when they see a problem for the first time. The method removes the panic: you never guess, you follow a professional process used in real IT jobs.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot wrap" id="project">
+  <a class="brand" href="#top"><span class="logo">&gt;_</span><b>INTERN·IT</b></a>
+  <p class="about">A field guide for IT technician interns: the professional troubleshooting method, the problems you will actually meet, and a community record of how they were solved.</p>
+  <h6>Sections</h6>
+  <ul>
+    <li><a href="#method">The 6 steps</a></li><li><a href="#matrix">Problem library</a></li><li><a href="#community">Community solutions</a></li><li><a href="#checklist">Intern checklist</a></li><li><a href="#project">About this project</a></li>
+  </ul>
+  <h6>Remember</h6>
+  <p class="remember">One change at a time.<br>Test with the user watching.<br>Document the fix.</p>
+  <p class="legal">IT technician intern troubleshooting guide<br>Built for learning · not a substitute for senior advice</p>
+</footer>
+
+<dialog id="fixDialog"><div id="fixBody"></div><button class="btn" id="fixClose">Close</button></dialog>
+<script src="script.js"></script>
+</body>
+</html>
