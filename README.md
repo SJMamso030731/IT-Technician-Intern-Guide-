@@ -1,5 +1,7 @@
 # INTERN·IT: IT Technician Intern Troubleshooting Guide
 
+link site: https://it-technician-guide.netlify.app
+
 A field guide for IT technician interns, written by Sanele Mamso.
 
 It covers 70 common IT problems across 16 categories: power, slow computers,
@@ -16,15 +18,13 @@ Every problem is solved with the 6 steps of troubleshooting:
 5. Implement the fix
 6. Verify and document
 
-## Files
+files
 
 - index.html is the page structure
 - style.css is the styling
 - script.js holds the problems and solutions and the page logic
 
 Run it
-
-Keep the three files in one folder and open index.html in a browser.
 
 Author
 
